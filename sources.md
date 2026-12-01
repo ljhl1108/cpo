@@ -47,7 +47,7 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-11-24 |
-| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-11-23 |
+| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-01 |
 
 ## 한국 미디어
 
