@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-01
+마지막 업데이트: 2026-12-02
 
 ---
 
@@ -21,7 +21,7 @@
 | Semiconductor Engineering | https://semiengineering.com | 2026-06-01 | 2026-11-15 |
 | TrendForce | https://www.trendforce.com | 2026-06-10 | 2026-11-21 |
 | Digitimes | https://www.digitimes.com | 2026-06-10 | 2026-11-27 |
-| Tom's Hardware | https://www.tomshardware.com | 2026-11-15 | 2026-11-15 |
+| Tom's Hardware | https://www.tomshardware.com | 2026-11-15 | 2026-12-02 |
 | Semiconductor Today | https://www.semiconductor-today.com | 2026-11-26 | 2026-11-26 |
 
 ## 데이터센터 / 네트워크
@@ -47,14 +47,14 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-11-24 |
-| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-01 |
+| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-02 |
 
 ## 한국 미디어
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | The Elec | https://www.thelec.net | 2026-06-18 | 2026-11-23 |
-| Seoul Economic Daily | https://en.sedaily.com | 2026-11-27 | 2026-11-27 |
+| Seoul Economic Daily | https://en.sedaily.com | 2026-11-27 | 2026-12-02 |
 
 ---
 
