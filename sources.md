@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-02
+마지막 업데이트: 2026-12-03
 
 ---
 
@@ -37,9 +37,8 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| Futurum Group | https://futurumgroup.com | 2026-10-14 | 2026-11-11 |
 | SiliconANGLE | https://siliconangle.com | 2026-11-17 | 2026-11-17 |
-| 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-01 |
+| 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-03 |
 | Taipei Times | https://www.taipeitimes.com | 2026-11-25 | 2026-11-25 |
 
 ## 기업 공식 채널
@@ -62,4 +61,4 @@
 | 출처 | URL | 추가일 | 마지막 기사 | 발굴 경위 |
 |------|-----|--------|------------|----------|
 | Optical Connections News | https://opticalconnectionsnews.com | 2026-11-29 | 2026-11-29 | CPO/광통신 전문 아카이브 확인, Ayar Labs CPO 기사 등 발굴 |
-| Pozo's Weekly Photonics | https://jpozo.substack.com | 2026-11-29 | 2026-11-29 | 광통신 주간 브리핑, 2026-11-27 발간 확인 |
+| Pozo's Weekly Photonics | https://jpozo.substack.com | 2026-11-29 | 2026-12-03 | 광통신 주간 브리핑, 2026-11-27 발간 확인 |
