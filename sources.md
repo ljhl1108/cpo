@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-06
+마지막 업데이트: 2026-12-07
 
 ---
 
@@ -19,7 +19,6 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| Semiconductor Engineering | https://semiengineering.com | 2026-06-01 | 2026-11-15 |
 | TrendForce | https://www.trendforce.com | 2026-06-10 | 2026-12-05 |
 | Digitimes | https://www.digitimes.com | 2026-06-10 | 2026-12-06 |
 | Tom's Hardware | https://www.tomshardware.com | 2026-11-15 | 2026-12-02 |
@@ -29,7 +28,6 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| Fierce Network | https://www.fierce-network.com | 2026-10-16 | 2026-11-15 |
 | HPCwire | https://www.hpcwire.com | 2026-11-16 | 2026-11-16 |
 | SDxCentral | https://www.sdxcentral.com | 2026-11-17 | 2026-11-17 |
 | Supercomputing News | https://www.supercomputing.news | 2026-11-18 | 2026-11-18 |
@@ -39,14 +37,14 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | SiliconANGLE | https://siliconangle.com | 2026-11-17 | 2026-11-17 |
-| 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-03 |
+| 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-07 |
 | Taipei Times | https://www.taipeitimes.com | 2026-11-25 | 2026-11-25 |
 
 ## 기업 공식 채널
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-11-24 |
+| PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-12-07 |
 | GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-02 |
 
 ## 한국 미디어
