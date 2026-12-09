@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-08
+마지막 업데이트: 2026-12-09
 
 ---
 
@@ -29,14 +29,12 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | HPCwire | https://www.hpcwire.com | 2026-11-16 | 2026-12-08 |
-| SDxCentral | https://www.sdxcentral.com | 2026-11-17 | 2026-11-17 |
 | Supercomputing News | https://www.supercomputing.news | 2026-11-18 | 2026-11-18 |
 
 ## 일반 기술 미디어
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| SiliconANGLE | https://siliconangle.com | 2026-11-17 | 2026-11-17 |
 | 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-07 |
 | Taipei Times | https://www.taipeitimes.com | 2026-11-25 | 2026-11-25 |
 
@@ -44,14 +42,14 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-12-07 |
+| PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-12-09 |
 | GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-08 |
 
 ## 한국 미디어
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| The Elec | https://www.thelec.net | 2026-06-18 | 2026-11-23 |
+| The Elec | https://www.thelec.net | 2026-06-18 | 2026-12-09 |
 | Seoul Economic Daily | https://en.sedaily.com | 2026-11-27 | 2026-12-02 |
 
 ---
