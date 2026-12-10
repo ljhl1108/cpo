@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-09
+마지막 업데이트: 2026-12-10
 
 ---
 
@@ -11,7 +11,7 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| Converge Digest | https://convergedigest.com | 2026-06-16 | 2026-12-08 |
+| Converge Digest | https://convergedigest.com | 2026-06-16 | 2026-12-10 |
 | Optical Connections News | https://opticalconnectionsnews.com | 2026-11-29 | 2026-11-29 |
 | Pozo's Weekly Photonics | https://jpozo.substack.com | 2026-11-29 | 2026-12-05 |
 
@@ -28,8 +28,7 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| HPCwire | https://www.hpcwire.com | 2026-11-16 | 2026-12-08 |
-| Supercomputing News | https://www.supercomputing.news | 2026-11-18 | 2026-11-18 |
+| HPCwire | https://www.hpcwire.com | 2026-11-16 | 2026-12-10 |
 
 ## 일반 기술 미디어
 
@@ -43,7 +42,7 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | PR Newswire | https://www.prnewswire.com | 2026-06-10 | 2026-12-09 |
-| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-08 |
+| GlobeNewswire | https://www.globenewswire.com | 2026-06-26 | 2026-12-10 |
 
 ## 한국 미디어
 
