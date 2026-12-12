@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-11
+마지막 업데이트: 2026-12-12
 
 ---
 
@@ -19,8 +19,8 @@
 
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
-| TrendForce | https://www.trendforce.com | 2026-06-10 | 2026-12-08 |
-| Digitimes | https://www.digitimes.com | 2026-06-10 | 2026-12-06 |
+| TrendForce | https://www.trendforce.com | 2026-06-10 | 2026-12-12 |
+| Digitimes | https://www.digitimes.com | 2026-06-10 | 2026-12-12 |
 | Tom's Hardware | https://www.tomshardware.com | 2026-11-15 | 2026-12-02 |
 | Semiconductor Today | https://www.semiconductor-today.com | 2026-11-26 | 2026-11-26 |
 
@@ -36,6 +36,7 @@
 |------|-----|--------|------------|
 | 24/7 Wall St. | https://247wallst.com | 2026-11-18 | 2026-12-07 |
 | Taipei Times | https://www.taipeitimes.com | 2026-11-25 | 2026-12-11 |
+| The Next Web | https://thenextweb.com | 2026-12-08 | 2026-12-08 |
 
 ## 기업 공식 채널
 
@@ -56,5 +57,4 @@
 ## 신규 발굴 출처 (루틴 자동 추가)
 | 출처 | URL | 추가일 | 마지막 기사 | 발굴 경위 |
 |------|-----|--------|------------|----------|
-| The Next Web | https://thenextweb.com | 2026-12-08 | 2026-12-08 | Beacon Photonics $20M 시드 기사 발굴 (실리콘 집적 레이저, CPO 광원) |
 
