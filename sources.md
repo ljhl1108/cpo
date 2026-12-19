@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-17
+마지막 업데이트: 2026-12-19
 
 ---
 
@@ -22,7 +22,6 @@
 | TrendForce | https://www.trendforce.com | 2026-06-10 | 2026-12-14 |
 | Digitimes | https://www.digitimes.com | 2026-06-10 | 2026-12-16 |
 | Tom's Hardware | https://www.tomshardware.com | 2026-11-15 | 2026-12-17 |
-| Semiconductor Today | https://www.semiconductor-today.com | 2026-11-26 | 2026-11-26 |
 
 ## 데이터센터 / 네트워크
 
@@ -51,12 +50,12 @@
 |------|-----|--------|------------|
 | The Elec | https://www.thelec.net | 2026-06-18 | 2026-12-17 |
 | Seoul Economic Daily | https://en.sedaily.com | 2026-11-27 | 2026-12-16 |
+| Korea Herald | https://www.koreaherald.com | 2026-12-13 | 2026-12-17 |
+| 전자신문 | https://www.etnews.com | 2026-12-14 | 2026-12-14 |
 
 ---
 
 ## 신규 발굴 출처 (루틴 자동 추가)
 | 출처 | URL | 추가일 | 마지막 기사 | 발굴 경위 |
 |------|-----|--------|------------|----------|
-| Korea Herald | https://www.koreaherald.com | 2026-12-13 | 2026-12-17 | Samsung CPO/IEDM 기사 발굴 (한국 반도체 기업 영문 보도 전문) |
-| 전자신문 | https://www.etnews.com | 2026-12-14 | 2026-12-14 | CPO 기판·실리콘 포토닉스 기사 발굴 (한국 전자산업 전문) |
 
