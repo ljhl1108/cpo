@@ -3,7 +3,7 @@
 > 이 문서는 루틴에 의해 자동으로 업데이트됩니다.
 > 새로운 출처가 발견되면 자동으로 추가되고, 21일 이상 기사가 없으면 자동으로 제거됩니다.
 
-마지막 업데이트: 2026-12-21
+마지막 업데이트: 2026-12-22
 
 ---
 
@@ -12,7 +12,6 @@
 | 출처 | URL | 추가일 | 마지막 기사 |
 |------|-----|--------|------------|
 | Converge Digest | https://convergedigest.com | 2026-06-16 | 2026-12-16 |
-| Optical Connections News | https://opticalconnectionsnews.com | 2026-11-29 | 2026-11-29 |
 | Pozo's Weekly Photonics | https://jpozo.substack.com | 2026-11-29 | 2026-12-05 |
 
 ## 반도체 / 기술 미디어
