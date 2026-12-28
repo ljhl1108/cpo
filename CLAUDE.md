@@ -24,3 +24,8 @@
 - 메일의 "최근 24시간" 표기도 "최근 48시간"으로 쓴다.
 - 기간이 겹치므로 중복 확인을 반드시 한다. Gmail에서 `subject:"CPO 뉴스 요약" newer_than:4d`로 찾은 **메일 본문을 열어**, 이미 보낸 기사 URL과 새 사실이 없는 같은 사건은 제외한다.
 - 건수 상한(주요 7건, 기판 4건)과 48시간보다 오래된 기사를 넣지 않는 규칙은 유지한다.
+
+## 접속 상태 (2026-12-28 네트워크 허용 후 재확인)
+- 네트워크가 열렸다. 위의 "직접 접속을 막는다"는 내용보다 이 항목이 우선한다. 출처를 `curl`로 직접 방문한다.
+- RSS가 확인된 곳: `https://convergedigest.com/feed/`, `https://www.digitimes.com/rss/daily.xml`, `https://www.thelec.kr/rss/allArticle.xml`, `https://rss.etnews.com/Section901.xml`
+- 사이트가 자동 접속을 거부(403)한 곳: TrendForce 첫 화면, HPCwire, GlobeNewswire, TokenPost. 이곳은 WebSearch `allowed_domains`로 확인한다.
